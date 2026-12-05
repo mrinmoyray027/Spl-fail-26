@@ -2,47 +2,46 @@
 ## Project Proposal
 
 ### 1. Project Title
-Write the name of your proposed project.
+SmartMart – Grocery Shop Management System
 
 ### Group Members
 
 | No. | Name | Student ID | GitHub Username | Responsibility |
 |---|---|---|---|---|
-| 01 | | | | |
-| 02 | | | | |
-| 03 | | | | |
+| 01 | Mrinmoy Roy | 0112620136 | mrinmoyray027 | Add and View Products |
+| 02 | Al Arafat | 0112620131 | alarafat007 | Search and Update Products |
+| 03 | MD. Muhtasim Foyaiz | 0112620126 | foyaiznabil007 | Sales and File Handling |
 
 ### 2. Problem Statement
-What problem does your project aim to solve?
+A grocery shop has many products. It can be hard to manage product names, prices, stock, and sales by hand. Mistakes may also happen. SmartMart will help manage these tasks easily.
 
 ### 3. Project Objectives
-What do you want to achieve through this project?
-
-1.
-2.
-3.
+1. To add and view product information.
+2. To search and update product records.
+3. To sell products and make bills.
+4. To save product information in a file.
 
 ### 4. Proposed Solution
-Briefly explain how your program will solve the problem.
+SmartMart will be a simple C program with a menu. The user can add, view, search, and update products. The user can also sell products and make a bill. The program will save product information in a file and load it when the program starts.
 
 ### 5. Target Users
-Who will use your program?
+• Small grocery shop owners
+• Shop workers
 
 ### 6. Expected Outcome
-What will your program be able to do when completed?
+The program will be able to:
+• Add and show products.
+• Search products by ID.
+• Update product price and quantity.
+• Sell products and calculate the bill.
+• Reduce stock after a sale.
+• Save and load product data.
+• Show a simple stock report.
 
 ### 7. Programming Concepts
-Which C programming concepts will you use?
+☒ Variables and Data Types    ☒ Input and Output    ☒ Operators
+☒ If-Else    ☒ Switch    ☒ Loops
+☒ Functions    ☒ Arrays    ☒ Strings    ☒ File
+☒ Other: Structure (struct)
 
-- [ ] Variables and Data Types
-- [ ] Input and Output
-- [ ] Operators
-- [ ] If-Else
-- [ ] Switch
-- [ ] Loops
-- [ ] Functions
-- [ ] Arrays
-- [ ] Strings
-- [ ] File
-- [ ] Other:
 
