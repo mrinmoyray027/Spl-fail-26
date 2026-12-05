@@ -1,21 +1,37 @@
 #include <stdio.h>
 
-int main() {
-    char a[100];
-    int co = 0;
+int main()
+{
+    char a[100], b[100];
+    int i, j, count = 0;
 
-    printf("a=: ");
+    printf("a: ");
     gets(a);
 
-   
+    printf("b: ");
+    gets(b);
 
-    for (int i = 0; a[i] != '\0'; i++) {
     
-    if(a[i]=='a'||a[i]=='e'||a[i]=='i'||a[i]=='o'||a[i]=='u'||a[i]=='A'||a[i]=='E'||a[i]=='I'||a[i]=='O'||a[i]=='U')
+    for(i = 0; a[i] != '\0'; i++)
     {
-        co++;
-    }}
-    printf("%d",co);
+        count++;
+    }
+
+    
+    a[count] = ' ';
+    count++;
+
+    
+    for(j = 0; b[j] != '\0'; j++)
+    {
+        a[count] = b[j];
+        count++;
+    }
+
+    
+    a[count] = '\0';
+
+    printf(" %s", a);
 
     return 0;
 }
