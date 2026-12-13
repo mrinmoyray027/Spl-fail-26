@@ -3,14 +3,16 @@
 
 | Problem | Error Type | What Went Wrong? | How I Fixed It |
 |---|---|---|---|
-| String | Syntax | I forgot to include string.h | I added #include <string.h> |
-| String | Logical | I used the wrong string length | I checked the string length carefully |
-| String | Runtime | I used scanf() for input with spaces | I used fgets() |
+| | Syntax | | |
+| | Logical | | |
+| | Runtime | | |
 
 ## My Most Important Mistake
 
-My biggest mistake was using == to compare two strings. I learned that I need to use strcmp() to compare strings. This helped me understand string handling better .
+Describe one mistake that helped
+you understand C programming better.
 
 ## How I Will Avoid It Next Time
-I will check my code, follow the correct rules, and practice more. I will test my programs with different inputs.
+
+Write your learning point.
 
