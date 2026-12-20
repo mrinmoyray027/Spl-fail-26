@@ -11,7 +11,7 @@ int main()
     int m[5];
 
     printf("Name: ");
-    scanf("%99s", n);
+    gets(n);
 
     for(int i = 0; i < 5; i++)
     {
