@@ -1,18 +1,27 @@
 #include <stdio.h>
 
 int main() {
-   char word[100];
-   int count=0;
-   printf("Word=");
-   scanf("%99s",word);
-   for (int i=0;word[i]!='\0';i++)
-   {
-    count++;
-   }
-  for(int j=count-1;j>=0;j--)
-  {
-    printf("%c",word[j]);
-  }
+    char word[100];
+    int vo = 0,con=0;
+    printf("Word=");
+    scanf("%99s", word);
+    for (int i = 0; word[i] != '\0'; i++) {
+        if((word[i] >= 'a' && word[i] <= 'z') ||
+        (word[i] >= 'A' && word[i] <= 'Z'))
+        {
+        if (word[i] == 'a' || word[i] == 'e' || word[i] == 'i' ||
+                word[i] == 'o' || word[i] == 'u' || word[i] == 'A' ||
+                word[i] == 'E' || word[i] == 'I' || word[i] == 'O' ||
+                word[i] == 'U')
+                {
+                    vo++;
+                }
+                else{
+                    con++;
+                }}
+    }
+    printf("Total vowels=%d",vo);
+    printf("\nTotal con=%d",con);
+
     return 0;
 }
-
